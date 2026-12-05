@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123d32">
+<meta name="description" content="আমার রাঙ্গুনিয়া — রাঙ্গুনিয়া উপজেলার তথ্য, সেবা, প্রতিষ্ঠান, জরুরি যোগাযোগ ও স্থানীয় পরিচিতির ডিজিটাল প্ল্যাটফর্ম।">
+<title>আমার রাঙ্গুনিয়া | হাতের মুঠোয় পুরো রাঙ্গুনিয়া</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">র</span><span><b>আমার রাঙ্গুনিয়া</b><small>AMAR RANGUNIA</small></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="মেনু">☰</button>
+  <nav id="nav"><a href="#services">সেবাসমূহ</a><a href="#directory">তথ্যভাণ্ডার</a><a href="#add">তথ্য জমা দিন</a><a href="#about">আমাদের সম্পর্কে</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">রাঙ্গুনিয়ার নিজস্ব ডিজিটাল ঠিকানা</span>
+    <h1>হাতের মুঠোয়<br><em>পুরো রাঙ্গুনিয়া!</em></h1>
+    <p>রাঙ্গুনিয়ার জরুরি যোগাযোগ, প্রতিষ্ঠান, শিক্ষা, চিকিৎসা, ব্যবসা, পরিবহন ও স্থানীয় তথ্য—সব এক জায়গায়।</p>
+    <form class="searchbox" id="searchForm"><span>⌕</span><input id="searchInput" placeholder="কী খুঁজছেন? যেমন: হাসপাতাল, স্কুল, অ্যাম্বুলেন্স..." aria-label="তথ্য খুঁজুন"><button>খুঁজুন</button></form>
+    <div class="hero-links"><a href="#emergency">জরুরি সেবা দেখুন →</a><a href="#add">তথ্য যুক্ত করুন →</a></div>
+  </div>
+  <div class="hero-art"><div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><div class="river"></div><div class="art-label">আমার রাঙ্গুনিয়া<br><small>আমাদের এলাকা, আমাদের পরিচয়</small></div></div>
+</section>
+<section class="quick-stats">
+ <div><b>এক প্ল্যাটফর্ম</b><span>স্থানীয় তথ্য ও সেবা</span></div><div><b>উপজেলাজুড়ে</b><span>ইউনিয়ন ও পৌরসভা</span></div><div><b>যাচাইকৃত তথ্য</b><span>প্রশাসকের অনুমোদনে</span></div>
+</section>
+<section class="section" id="services">
+ <div class="section-head"><div><span class="eyebrow">এক নজরে</span><h2>আপনার প্রয়োজনীয় সেবা</h2></div><p>বিভাগ নির্বাচন করুন অথবা উপরের সার্চ বক্সে খুঁজুন।</p></div>
+ <div class="category-grid" id="categoryGrid"></div>
+</section>
+<section class="emergency" id="emergency">
+ <div><span class="eyebrow light">জরুরি প্রয়োজনে</span><h2>সময় নষ্ট নয়,<br>দ্রুত সঠিক তথ্য খুঁজুন</h2><p>জরুরি নম্বর ও সেবাদাতার তথ্য যাচাই করে প্রকাশ করা হবে। ভুল বা পুরোনো তথ্য পেলে সংশোধনের অনুরোধ জানান।</p></div>
+ <div class="emergency-box"><div class="emergency-icon">✚</div><b>জরুরি যোগাযোগ</b><p>অ্যাম্বুলেন্স · হাসপাতাল · থানা · ফায়ার সার্ভিস · বিদ্যুৎ অফিস</p><a href="#directory">তথ্য খুঁজুন →</a><small>প্রাণঘাতী জরুরি অবস্থায় স্থানীয় জরুরি সেবা বা জাতীয় জরুরি নম্বর ৯৯৯-এ যোগাযোগ করুন।</small></div>
+</section>
+<section class="section" id="directory">
+ <div class="section-head"><div><span class="eyebrow">স্থানীয় ডিরেক্টরি</span><h2>তথ্যভাণ্ডার</h2></div><span class="count" id="resultCount">তথ্য লোড হচ্ছে</span></div>
+ <div class="filters"><input id="filterSearch" placeholder="নাম, এলাকা বা সেবা লিখুন"><select id="areaFilter"><option value="">সব এলাকা</option><option>রাঙ্গুনিয়া পৌরসভা</option><option>রাজানগর</option><option>হোছনাবাদ</option><option>স্বনির্ভর রাঙ্গুনিয়া</option><option>মরিয়মনগর</option><option>পারুয়া</option><option>পোমরা</option><option>বেতাগী</option><option>সরফভাটা</option><option>শিলক</option><option>চন্দ্রঘোনা</option><option>কোদালা</option><option>ইসলামপুর</option><option>দক্ষিণ রাজানগর</option><option>লালানগর</option></select></div>
+ <div id="directoryList" class="directory-list"></div>
+ <p class="notice">এটি প্রাথমিক ডেমো সংস্করণ। বাস্তব প্রতিষ্ঠানের তথ্য যাচাই ও অনুমোদনের পর যুক্ত হবে।</p>
+</section>
+<section class="submit-section" id="add">
+ <div><span class="eyebrow light">আপনার সহযোগিতা চাই</span><h2>আপনার জানা তথ্য<br>আমাদের জানান</h2><p>নিজের প্রতিষ্ঠান, সেবা, জরুরি নম্বর, ঠিকানা বা সংশোধনের তথ্য জমা দিন। যাচাই শেষে প্রকাশ করা হবে।</p></div>
+ <div class="submit-card"><h3>তথ্য জমা দেওয়ার নিয়ম</h3><ol><li>প্রতিষ্ঠান/সেবার সঠিক নাম লিখুন</li><li>সঠিক ফোন ও ঠিকানা দিন</li><li>প্রয়োজনে ছবি বা প্রমাণ দিন</li><li>প্রশাসকের যাচাইয়ের জন্য অপেক্ষা করুন</li></ol><a class="btn" id="submitLink" href="mailto:amar.rangunia@example.com?subject=আমার%20রাঙ্গুনিয়া%20তথ্য%20জমা">তথ্য জমা দিন ↗</a><small>প্রকাশের আগে তথ্য যাচাই করা হবে।</small></div>
+</section>
+<section class="section earning" id="partners">
+ <div class="section-head"><div><span class="eyebrow">স্থানীয় উদ্যোগকে এগিয়ে নিন</span><h2>ব্যবসায়িক প্রচারণা ও পার্টনারশিপ</h2></div></div>
+ <div class="earning-grid"><article><span>★</span><h3>ফিচার্ড লিস্টিং</h3><p>স্থানীয় ব্যবসা বা প্রতিষ্ঠানের পরিচিতি বিশেষভাবে তুলে ধরার সুযোগ।</p></article><article><span>▣</span><h3>স্পন্সরড ব্যানার</h3><p>হোমপেজে স্পন্সরড প্রচারণা—স্পষ্ট বিজ্ঞাপন চিহ্নসহ।</p></article><article><span>↗</span><h3>স্থানীয় বিজ্ঞাপন</h3><p>চাকরি, অনুষ্ঠান, প্রশিক্ষণ ও ব্যবসায়িক প্রচারণার জন্য যোগাযোগ করুন।</p></article></div>
+ <p class="notice">বিজ্ঞাপন/প্রিমিয়াম সেবা চালুর আগে মূল্য, শর্ত ও যোগাযোগের তথ্য প্রকাশ করা হবে। সাধারণ তথ্য ও জরুরি সেবা বিনামূল্যে থাকবে।</p>
+</section>
+<section class="about" id="about"><div><span class="eyebrow">আমাদের লক্ষ্য</span><h2>রাঙ্গুনিয়ার তথ্য, রাঙ্গুনিয়ার মানুষের জন্য</h2></div><p>আমার রাঙ্গুনিয়া একটি স্থানীয় তথ্য ও সেবা উদ্যোগ। নির্ভুল তথ্য, সহজ যোগাযোগ এবং এলাকার ইতিবাচক পরিচিতি তুলে ধরাই আমাদের লক্ষ্য। এই প্ল্যাটফর্মের তথ্য প্রশাসকের যাচাই ও অনুমোদনের ভিত্তিতে হালনাগাদ করা হবে।</p></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">র</span><span><b>আমার রাঙ্গুনিয়া</b><small>AMAR RANGUNIA</small></span></a><p>আমাদের এলাকা, আমাদের পরিচয়।</p><div><a href="#about">আমাদের সম্পর্কে</a><a href="#add">তথ্য জমা দিন</a><a href="privacy.html">গোপনীয়তা নীতি</a></div><small>© <span id="year"></span> আমার রাঙ্গুনিয়া। সর্বস্বত্ব সংরক্ষিত।</small></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
